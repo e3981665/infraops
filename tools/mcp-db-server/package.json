@@ -11,8 +11,8 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "pg": "^8.20.0",
-    "zod": "^4.1.12"
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "pg": "^8.22.0",
+    "zod": "^4.4.3"
   }
 }
